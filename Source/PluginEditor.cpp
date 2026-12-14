@@ -45,7 +45,7 @@ void VocalAutoMixEditor::resized()
     mode.setBounds (getWidth() - 140, 16, 120, 28);
 
     area.removeFromTop (75);
-    area.reduceHorizontally (10);
+    area.reduce (10, 0);
     const int w = area.getWidth() / (int) knobs.size();
 
     for (auto& k : knobs)
